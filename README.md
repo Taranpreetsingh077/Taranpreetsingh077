@@ -18,6 +18,7 @@
 - [Network Traffic Analyzer](https://github.com/Taranpreet-Mander/network-traffic-analyzer) — Python/scapy tool that reads a pcap and reports protocols, top talkers, and basic port-scan detection
 - [Port Scanner](https://github.com/Taranpreet-Mander/port-scanner) — multithreaded TCP port scanner in Python (stdlib only) with banner grabbing and service names
 - [File Integrity Monitor](https://github.com/Taranpreet-Mander/file-integrity-monitor) — SHA-256 baseline tool that detects new/modified/deleted files (a mini Tripwire/AIDE)
+- [Dir-Buster](https://github.com/Taranpreet-Mander/dir-buster) — multithreaded web directory/file brute-forcer (a mini gobuster) for authorised web-pentest recon
 
 ## Portfolio and Contact
 - Portfolio: https://taranpreet-mander.github.io/portfolio
